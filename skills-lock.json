@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "wp-ability-development": {
+      "commit": "2410a9f553542c213f1605db8e02e70acae8e43a",
+      "computedHash": "0d2dfb82cc96cfa547144a60ad3a06c17e0225b1e72f95da6a2bc53d63eb742a",
+      "skillPath": "skills/wp-ability-development/SKILL.md",
+      "source": "wordpress/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
